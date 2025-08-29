@@ -41,3 +41,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase configs (keep private if your repo is public)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Environment/secret keys
+*.env
